@@ -1,2 +1,2 @@
 # Tutorials
-- How-to use the sandbox manager on the dev pipeline
+- [Exploring with the Mozilla Data Pipeline Demo](https://mana.mozilla.org/wiki/display/CLOUDSERVICES/Exploring+with+the+Mozilla+Data+Pipeline+Demo)
